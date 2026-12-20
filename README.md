@@ -33,7 +33,11 @@ To develop a C program using the static storage class in a function with a param
 ### Step 8:
   Stop
 # Program:
+<img width="1441" height="618" alt="101 102" src="https://github.com/user-attachments/assets/a0a7673e-3e35-4482-a885-9fee8abfb9cf" />
+
 # Output:
+<img width="1441" height="618" alt="101 102" src="https://github.com/user-attachments/assets/f57e0356-ca1f-4e06-ad9f-57aace3e9e61" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -79,7 +83,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 11:
   Stop
 # Program:
+<img width="767" height="982" alt="choice add sub div" src="https://github.com/user-attachments/assets/162a8393-f63c-4727-9218-b6e6c9e867d0" />
+
 # Output:
+<img width="767" height="982" alt="choice add sub div" src="https://github.com/user-attachments/assets/01f2c3ef-44ab-43d8-941f-d8759c804f2e" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -123,7 +131,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 10:
   Stop
 # Program:
+<img width="1237" height="832" alt="empl" src="https://github.com/user-attachments/assets/919e4a9a-18d5-4554-91d2-ad5508f15ea2" />
+
 # Output:
+<img width="1237" height="832" alt="empl" src="https://github.com/user-attachments/assets/be80af48-a486-4ed9-9c83-adc152684f07" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -166,7 +178,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 9:
   Stop
 # Program:
+<img width="1486" height="600" alt="present age" src="https://github.com/user-attachments/assets/95b2fe7d-80a4-461d-8e17-3e9383ee62c9" />
+
 # Output:
+<img width="1486" height="600" alt="present age" src="https://github.com/user-attachments/assets/6428e8e0-3d0c-498e-9c3b-d5b688a8600e" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -190,7 +206,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 4:
   Declare a union variable `var` of type `abc`.
 ### Step 5:
-  Declare a pointer `ptr` of type `union abc*`.
+  Declare a pointer `ptr` of type `union abc*`.f
 ### Step 6:
   Assign the address of `var` to `ptr`.
 ### Step 7:
@@ -202,7 +218,14 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 10:
   Stop
 # Program:
+<img width="1829" height="669" alt="Screenshot 2026-12-20 150039" src="https://github.com/user-attachments/assets/aa557a3b-f191-4b57-bec7-6d093ba76674" />
+
+
+
 # Output:
+
+<img width="1829" height="669" alt="Screenshot 2026-12-20 150039" src="https://github.com/user-attachments/assets/fbe80c64-a88c-4d6f-a3f1-34cbaf498410" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
